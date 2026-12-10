@@ -1,0 +1,13 @@
+mediapipe
+faster-whisper
+sounddevice
+edge-tts
+pygame
+pyttsx3
+pyautogui
+pyperclip
+pynput
+PySide6
+pillow
+# next line is optional (fast screen scan): without it Talos uses the slower picture model
+rapidocr-onnxruntime
